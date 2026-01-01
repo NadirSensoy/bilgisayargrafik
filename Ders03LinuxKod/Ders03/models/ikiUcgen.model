@@ -1,0 +1,10 @@
+VertexAttributes    Position    Color
+TriangleCount   2
+   x       y     z       r       g       b       a
+-0.7f   -0.7f   0.0f    1.0f    0.0f    0.0f    1.0f 
+-0.3f   -0.1f   0.0f    0.0f    0.0f    1.0f    1.0f 
+ 0.0f   -0.8f   0.0f    0.0f    1.0f    0.0f    1.0f 
+
+0.7f    0.7f    0.0f    1.0f    0.0f    0.0f    1.0f 
+0.3f    0.1f    0.0f    0.0f    0.0f    1.0f    1.0f 
+0.0f    0.8f    0.0f    0.0f    1.0f    0.0f    1.0f      
